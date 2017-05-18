@@ -10,7 +10,7 @@ The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just 
 
 ![Fake News](http://img.huffingtonpost.com/asset/,scalefit_600_noupscale/582b9472150000d507b0d2eb.jpeg)
 
-_From the HuffPost article – [Here Are Some Of Those Fake News Stories That Mark Zuckerberg Isn't Worried About]_(http://www.huffingtonpost.com.au/entry/facebook-fake-news-stories-zuckerberg_us_5829f34ee4b0c4b63b0da2ea)
+_From the HuffPost article – [Here Are Some Of Those Fake News Stories That Mark Zuckerberg Isn't Worried About](http://www.huffingtonpost.com.au/entry/facebook-fake-news-stories-zuckerberg_us_5829f34ee4b0c4b63b0da2ea)_
 
 We see the ability to mimic anyone’s voice to say anything as a closing of the loop - if it [looks real](https://www.youtube.com/watch?v=ohmajJTcpNk) and [sounds real](https://lyrebird.ai/ethics), maybe it is real.     
 ![Face2face](https://www.youtube.com/watch?v=ohmajJTcpNk)
