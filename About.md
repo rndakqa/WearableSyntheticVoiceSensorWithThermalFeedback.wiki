@@ -10,9 +10,7 @@ We see the ability to mimic anyone’s voice to say anything as a closing of the
 
 FACE2FACE
 
-To combat this we created a wearable device powered by a neural net trained on real and synthetic voices. Worn on the ear it is equiped with a thermal [peltier plate](https://en.wikipedia.org/wiki/Thermoelectric_cooling) that, when a synthetic voice is detected, cools the skin to alert the wearer
-***
- the voice they are hearing was synthesised, (by a cold and lifeless machine).         
+To combat this we created a wearable device powered by a neural net trained on real and synthetic voices. Worn on the ear it is equiped with a thermal [peltier plate](https://en.wikipedia.org/wiki/Thermoelectric_cooling) that, when a synthetic voice is detected, cools the skin to alert the wearer the voice they are hearing was synthesised, (by a cold and lifeless machine).         
 
 IMAGE OF DEVICE  AND THERMAL COMPONENT
 
