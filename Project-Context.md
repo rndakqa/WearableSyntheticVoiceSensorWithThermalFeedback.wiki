@@ -4,6 +4,8 @@ As AI starts to robustly understand and synthesise all manner of things, from [h
 
 _Experiments with style transfer – Gene Kogan_
 
+
+
 The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just getting started. Near the end of 2017 it’s possible we’ll be consuming content synthesised to mimic real people. Leaving us in a sea of disinformation powered by AI and machine learning. The media, [giant tech corporations](https://www.ft.com/content/0feeafe6-2c01-11e7-9ec8-168383da43b7) and [citizens](https://www.wsj.com/articles/most-students-dont-know-when-news-is-fake-stanford-study-finds-1479752576) already struggle to discern fact from fiction. And as this technology is democratised it will be even more prevalent. 
 
 FAKE NEWS IMAGE
