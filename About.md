@@ -18,7 +18,7 @@ IMAGE OF DEVICE  AND THERMAL COMPONENT
 
 To make this work we developed a custom circuit board using the tiny Simblee BLE chip, and an app to stream audio to a Tensor Flow application running a neural net trained on synthetic voices. 
 
-<iframe frameborder='0' height='448' marginheight='0' marginwidth='0' scrolling='no' src='https://circuits.io/circuits/4984689-wearable-synthetic-voice-sensor-with-thermal-feedback/embed#pcb' width='650'></iframe>
+<iframe frameborder='0' height='448' src='https://circuits.io/circuits/4984689-wearable-synthetic-voice-sensor-with-thermal-feedback/embed#pcb' width='650'></iframe>
 
 DIAGRAM
 
