@@ -14,7 +14,7 @@ To combat this we created a wearable device powered by a neural net trained on r
 
 IMAGE OF DEVICE  AND THERMAL COMPONENT
 
-A Powerful IoT Device
+> ****A Powerful IoT Device****
 
 To make this work we developed a custom circuit board using the tiny Simblee BLE chip, and an app to stream audio to a Tensor Flow application running a neural net trained on synthetic voices. 
 
