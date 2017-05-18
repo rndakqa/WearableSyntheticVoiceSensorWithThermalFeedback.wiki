@@ -1,6 +1,8 @@
-As AI starts to robustly understand and synthesise all manner of things, from human speech to the creative style of famous painters, we’re entering an era where anything that can be digitised can be mimicked by AI. 
+As AI starts to robustly understand and synthesise all manner of things, from [human speech](https://deepmind.com/blog/wavenet-generative-model-raw-audio/) to the [creative style](http://genekogan.com/works/style-transfer/) of famous painters, we’re entering an era where anything that can be digitised can be mimicked by AI. 
 
 ![Example of Style Transfer from Gene Kogan](http://genekogan.com/images/style-transfer/ml_cubist_expressionist_impressionist.jpg)
+
+> Experiments with style transfer – Gene Kogan
 
 The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just getting started. Near the end of 2017 it’s possible we’ll be consuming content synthesised to mimic real people. Leaving us in a sea of disinformation powered by AI and machine learning. The media, [giant tech corporations](https://www.ft.com/content/0feeafe6-2c01-11e7-9ec8-168383da43b7) and [citizens](https://www.wsj.com/articles/most-students-dont-know-when-news-is-fake-stanford-study-finds-1479752576) already struggle to discern fact from fiction. And as this technology is democratised it will be even more prevalent. 
 
