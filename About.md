@@ -2,7 +2,7 @@ As AI starts to robustly understand and synthesise all manner of things, from hu
 
 ![Example of Style Transfer from Gene Kogan](http://genekogan.com/images/style-transfer/ml_cubist_expressionist_impressionist.jpg)
 
-The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just getting started. Near the end of 2017 it’s possible we’ll be consuming content synthesised to mimic real people. Leaving us in a sea of disinformation powered by AI and machine learning. The media and [giant tech corporations](https://www.ft.com/content/0feeafe6-2c01-11e7-9ec8-168383da43b7) already struggle to discern fact from fiction. And as this technology is democratised it will be even more prevalent. 
+The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just getting started. Near the end of 2017 it’s possible we’ll be consuming content synthesised to mimic real people. Leaving us in a sea of disinformation powered by AI and machine learning. The media, [giant tech corporations](https://www.ft.com/content/0feeafe6-2c01-11e7-9ec8-168383da43b7) and [citizens](https://www.wsj.com/articles/most-students-dont-know-when-news-is-fake-stanford-study-finds-1479752576) already struggle to discern fact from fiction. And as this technology is democratised it will be even more prevalent. 
 
 FAKE NEWS IMAGE
 
@@ -10,7 +10,9 @@ We see the ability to mimic anyone’s voice to say anything as a closing of the
 
 FACE2FACE
 
-To combat this we created a wearable device powered by a neural net trained on real and synthetic voices. Worn on the ear it is equiped with a thermal [peltier plate](https://en.wikipedia.org/wiki/Thermoelectric_cooling) that, when a synthetic voice is detected, cools the skin to alert the wearer the voice they are hearing was synthesised, (by a cold and lifeless machine).         
+To combat this we created a wearable device powered by a neural net trained on real and synthetic voices. Worn on the ear it is equiped with a thermal [peltier plate](https://en.wikipedia.org/wiki/Thermoelectric_cooling) that, when a synthetic voice is detected, cools the skin to alert the wearer
+***
+ the voice they are hearing was synthesised, (by a cold and lifeless machine).         
 
 IMAGE OF DEVICE  AND THERMAL COMPONENT
 
