@@ -14,7 +14,10 @@ _From the HuffPost article – [Here Are Some Of Those Fake News Stories That M
 
 We see the ability to mimic anyone’s voice to say anything as a closing of the loop - if it [looks real](https://www.youtube.com/watch?v=ohmajJTcpNk) and [sounds real](https://lyrebird.ai/ethics), maybe it is real.     
 ![Face2face](https://www.youtube.com/watch?v=ohmajJTcpNk)
-FACE2FACE
+
+![Face2Face](https://i.ytimg.com/vi/ohmajJTcpNk/maxresdefault.jpg)
+
+_Image of Face2Face in action_
 
 To combat this we created a wearable device powered by a neural net trained on real and synthetic voices. Worn on the ear it is equiped with a thermal [peltier plate](https://en.wikipedia.org/wiki/Thermoelectric_cooling) that, when a synthetic voice is detected, cools the skin to alert the wearer the voice they are hearing was synthesised, (by a cold and lifeless machine).         
 
