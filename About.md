@@ -20,6 +20,8 @@ To make this work we developed a custom circuit board using the tiny Simblee BLE
 
 <iframe frameborder='0' height='448' src='https://circuits.io/circuits/4984689-wearable-synthetic-voice-sensor-with-thermal-feedback/embed#pcb' width='650'></iframe>
 
+![PCB](https://github.com/rndakqa/WearableSyntheticVoiceSensorWithThermalFeedback/blob/master/PCBcomposite-01.png)
+
 DIAGRAM
 
 The irony is, the more technology improves the more adversarial it seems to become. Asking us fundamentally difficult questions. A great example being how to design software that chooses the best person/people to kill in a self driving car accident. The future holds countless more difficult questions posed by technological advances and we won’t be able to answer them all with more technology. 
