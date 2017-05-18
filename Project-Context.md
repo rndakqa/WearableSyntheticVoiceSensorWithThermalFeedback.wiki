@@ -8,7 +8,9 @@ _Experiments with style transfer – Gene Kogan_
 
 The [post-truth](https://en.wiktionary.org/wiki/post-truth#English) era is just getting started. Near the end of 2017 it’s possible we’ll be consuming content synthesised to mimic real people. Leaving us in a sea of disinformation powered by AI and machine learning. The media, [giant tech corporations](https://www.ft.com/content/0feeafe6-2c01-11e7-9ec8-168383da43b7) and [citizens](https://www.wsj.com/articles/most-students-dont-know-when-news-is-fake-stanford-study-finds-1479752576) already struggle to discern fact from fiction. And as this technology is democratised it will be even more prevalent. 
 
-FAKE NEWS IMAGE
+![Fake News](http://img.huffingtonpost.com/asset/,scalefit_600_noupscale/582b9472150000d507b0d2eb.jpeg)
+
+[Here Are Some Of Those Fake News Stories That Mark Zuckerberg Isn't Worried About](http://www.huffingtonpost.com.au/entry/facebook-fake-news-stories-zuckerberg_us_5829f34ee4b0c4b63b0da2ea)
 
 We see the ability to mimic anyone’s voice to say anything as a closing of the loop - if it [looks real](https://www.youtube.com/watch?v=ohmajJTcpNk) and [sounds real](https://lyrebird.ai/ethics), maybe it is real.     
 ![Face2face](https://www.youtube.com/watch?v=ohmajJTcpNk)
